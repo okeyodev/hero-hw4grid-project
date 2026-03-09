@@ -1,0 +1,150 @@
+
+/* || RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  background-color: hsl(214, 17%, 92%);  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 80px;
+ } 
+
+.grid-container { 
+  display: grid;
+  grid-template-areas: 
+  "daniel daniel jonathan kira"
+  "jeanette patrick patrick kira"
+  ;
+
+  grid-template-columns: 0.7fr 0.8fr 0.8fr 0.8fr;
+  grid-template-rows: auto auto;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.profile-img-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.daniel-clifford-container {
+  grid-area: daniel;
+  background-color: hsl(263, 55%, 52%);
+  background-image: url('/images/bg-pattern-quotation.svg');
+  background-repeat: no-repeat;
+
+  /* 4. Position it towards the top right */
+  background-position: top 0 right 20%; 
+}
+
+.jonathan-walters-container {
+  grid-area: jonathan;
+  background-color: hsl(217, 19%, 35%);
+}
+
+.patrick-abrams-container {
+  grid-area: patrick;
+  background-color: hsl(0, 0%, 7%);
+}
+
+.Jeanette-harmon-container {
+  grid-area: jeanette;
+  background-color: hsl(0, 0%, 100%);
+}
+
+.kira-whittle-contianer {
+  grid-area: kira;
+  background-color:
+  hsl(0, 0%, 100%);
+}
+
+.kira-whittle-contianer h4,
+.kira-whittle-contianer h3,
+.Jeanette-harmon-container h4,
+.Jeanette-harmon-container h3 {
+  color:  hsl(224, 10%, 42%);
+}
+
+.kira-whittle-contianer small,
+.kira-whittle-contianer q,
+.Jeanette-harmon-container small,
+.Jeanette-harmon-container q {
+  color: hsl(224, 10%, 45%);
+}
+
+.daniel-clifford-container,
+.jonathan-walters-container,
+.patrick-abrams-container,
+.Jeanette-harmon-container,
+.kira-whittle-contianer {
+  padding: 35px;
+  border-radius: 9px;
+}
+
+.profile-img-container img,
+.jonathan-walters-container img,
+.patrick-abrams-container img {
+  border: 2px solid  hsla(0, 0%, 81%, 0.577);
+}
+
+img {
+  border-radius: 35px;
+  width: 30px;
+  height: 30px;
+}
+
+h4 {
+  color: hsl(0, 0%, 100%);
+}
+
+h4, small, q {
+  font-size: 0.8rem;
+}
+
+small, q {
+  color: hsla(0, 0%, 81%, 0.795);
+}
+
+h3 {
+  font-size: 1rem;
+  color: hsl(0, 0%, 100%);
+  margin: 15px auto;
+}
+
+
+/* Mobile Device */
+@media (max-width: 575.98px) {
+
+  body {
+    padding: 40px 20px;
+    align-items: flex-start;
+  }
+
+  .grid-container { 
+  /* padding: 40px 0px; */
+  margin: 0 auto;
+  grid-template-areas: 
+  "daniel"
+  "jonathan"
+  "jeanette"
+  "patrick "
+  "kira"
+  ;
+
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  gap: 20px;
+  }
+}
